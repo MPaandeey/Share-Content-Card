@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #dacdc8;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.share-card {
+    background-color: #edeae4;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 8px 8px 0 #d1bcb9;
+    max-width: 450px;
+    width: 100%;
+}
+
+.share-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.4rem;
+    color: #222;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+    background-color: #dadada;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.icon:hover {
+    border: 2px solid #524e4c;
+}
+
+.icon img {
+    width: 24px;
+    height: 24px;
+
+}
+
+.icon:hover {
+    transform: scale(1.1);
+}
+
+
+.copy-label {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 1rem 0 0.5rem;
+}
+
+.copy-container {
+    display: flex;
+    background-color: #dadada;
+    border-radius: 8px;
+    overflow: hidden;
+    align-items: center;
+
+}
+
+.copy-input {
+    flex: 1;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 8px 0 0 8px;
+    background: transparent;
+    outline: none;
+}
+
+.copy-btn {
+    padding: 0.8rem 1rem;
+    border: none;
+    background-color: #d1bcb9;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.copy-btn:hover {
+    background-color: #c1bcb7;
+}
